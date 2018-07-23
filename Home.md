@@ -26,5 +26,11 @@ The progress during the ongoing GSOC period is summarised below:
 1. The main aim of this project is to provide a base for future work on building smart speakers/assistants with pocketbeagle.
 2. Also to build more complex VUI architechtures in the future.
 
+#### Useful links
+1. [Project Proposal Draft](http://elinux.org/BeagleBoard/GSoC/Modern_Speak_and_Spell)
+2. [Code](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/)
+3. [Documentation](https://anirbanbanik1998.github.io/Modern_Speak_and_Spell/)
+4. [Dashboard](https://summerofcode.withgoogle.com/dashboard/project/5684045455818752/details/)
+
 
 
