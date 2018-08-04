@@ -1,5 +1,5 @@
-### Modern_Speak_and_Spell wiki!
-This page summarises the progress made during the GSOC-2018 and the future prospects of the project.
+### GSoC work done:
+This summarises the progress made during GSoC 2018.
 
 #### Hardware
 The hardware used for this project are:
