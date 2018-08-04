@@ -1,3 +1,15 @@
+
+### My initial ideas and my approach to build it
+Before GSoC, I was hardly aware of this area, and so I didn't have any idea on how or where to start. I started using CMUSphinx because it was mainly for offline speech recognition. In the beginning I was just running commands like this:
+```
+pocketsphinx_continuous -inmic yes -lm charactes.lm -dict characters.dic > decode.txt
+```
+ to recognize my continuous input from the microphone, and if possible, decode the results into a file to be used later. But I really couldn't get a grip on how to process the text file efficiently, because...it was decoding silence intervals too...thus giving many blank output lines in the resulting file.
+My initial approach of applying VUI into my project was that I would try to parse the file contents every 't' seconds or so...and use it to provide input values to my games...but it was a faulty approach...as I didn't have any idea which word, if at all any, would be extracted out from the file. The fact was that my Speech Decoding Process was going completely independent of my games...and I had to start both processes manually, and stop them too...manually. This approach was doomed to fail...and I had to think of other ways to efficiently manage my problems.
+
+The solution was a script to wait until the first word is spoken, and neglect intervals of silence in between. Specifically, the games that I was building during my project period needed regular inputs from the user..so a slight mistiming of the input could cause significant errors. I decided to pause the game when asking for the input everytime...and resume it only after the speech is decoded completely into text. The input is live speech from the microphone, which gets recorded for processing, and split into different audio files based on the silence intervals.
+
+### API modules description
 The Speech Processing API mainly consists of the recorder and edit modules. 
 
 ```
@@ -28,4 +40,5 @@ until Keyboard Interrupt is pressed.
 Mainly required in the accuracy_checker scripts which in turn help in improving the phonetic dictionary.
 * OUTPUT_SHELL -> Specifies the output shell script to be run after decoding the text from the audio. Though an optional parameter, it is mainly used to apply the the decoded text in some other process. For information on usage in the project check out the game_launcher scripts and the game codes.
 
-This implementations were useful in designing the game-structures. This interface can also be used in building a Conversational UI mainly applicable for making Speech-Assistants with the PocketBeagle.
+This implementations were useful in designing the game-structures. This interface can also be used in building a Conversational UI mainly applicable for making Speech-Assistants with the PocketBeagle. Like for working on a series of commands sequentially, we can set the MULTI to True, to split the audio into different files to be processed later...as well as keep TRIALS to default value None, to keep on taking speech inputs indefinitely. Improvements on the logic are gladly welcome.
+
