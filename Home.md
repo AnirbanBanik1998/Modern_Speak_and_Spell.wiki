@@ -1,3 +1,11 @@
+## Introduction to the project
+This is basically a project to rebrain the original Speak and Spell by Texas Instruments, first introduced in 1978. The main improvement over its predecessor is the addition of Speech to Text functionalities in addition to Text to Speech. Not only this but I have tried to increase the complexity of the games further, as well has worked on building game GUIs with pygame modules.
+
+### Project structure description
+The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. Inputs like **START** and **GENERATE** (game-name) can launch any of the games...while inputs like **RESUME** resumes the previous game.
+The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves...subject to making an instance of the game class.
+
+
 ### GSoC work done:
 This summarises the progress made during GSoC 2018.
 
