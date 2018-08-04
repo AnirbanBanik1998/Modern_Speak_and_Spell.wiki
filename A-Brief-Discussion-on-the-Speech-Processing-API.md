@@ -10,8 +10,8 @@ This basically allows for having a recording interface with multiple implementat
 * CHANNELS -> Generally should be kept mono...in order to effectively decode.
 * RATE -> The sampling rate specified for audio recording and decoding...16kHz is preferred because CMUSphinx uses it.
 * CHUNK_SIZE -> The number of frames, the signals are split into. It is like a buffer which can be kept or thrown away.
-**Utility** :
 ```
+**Utility** :
 We use chunks of data instead of a continuous audio...because of processing power. 
 In terms of embedded development environments like the BeagleBone, chunking makes stream flow easier and prevents memory leaks.
 We can also perform analysis of the individual chunks to determine what to do with it.
