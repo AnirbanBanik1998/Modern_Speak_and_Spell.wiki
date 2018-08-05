@@ -1,12 +1,12 @@
 The hardware setup for the project requires the following main components:
 * PocketBeagle.
-![PocketBeagle]()
+![PocketBeagle](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/headers_LOEDHFISez.jpg)
 * USB Audio Device.
-![USB Audio Device]()
+![USB Audio Device](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/20180806_004150.jpg)
 * Microphone with Automatic Gain Control.
 ![Mic]()
 * USB Breakout Board.
-![Breakout]()
+![Breakout](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/img_20180415_191031_yuZH16fK5x.jpg)
 
 ### Circuit Assembly
 
