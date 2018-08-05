@@ -8,7 +8,7 @@ The hardware setup for the project requires the following main components:
 * USB Breakout Board.
 ![Breakout](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/img_20180415_191031_yuZH16fK5x.jpg)
 
-### Circuit Assembly
+## Circuit Assembly
 
 The entire circuit is connected as shown in the assembly diagram:
 ![Assembly]()
@@ -16,7 +16,7 @@ The entire circuit is connected as shown in the assembly diagram:
 The actual circuit looks like this:
 ![Practical]()
 
-#### Steps:
+### Steps:
 
 * Boot up the PocketBeagle with the [latest Linux image](https://beagleboard.org/latest-images)
 The process of flashing the linux image on a microSD card is described [here](https://beagleboard.org/getting-started)
@@ -25,7 +25,7 @@ The process of flashing the linux image on a microSD card is described [here](ht
 
 * Make some changes in the ALSA configuration files in order to use the USB Audio device as default.
 
-##### Edit /usr/share/alsa/alsa.conf
+#### Edit /usr/share/alsa/alsa.conf
 
 **Uncomment this line**
 ```
@@ -46,7 +46,7 @@ defaults.pcm.card 1 (from 0)
 # pcm.phoneline cards.pcm.phoneline
 ```
 
-##### Edit /etc/asound.conf
+#### Edit /etc/asound.conf
 ```
 pcm.usb
 {
