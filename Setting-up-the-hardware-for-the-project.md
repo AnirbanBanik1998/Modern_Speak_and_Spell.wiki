@@ -4,17 +4,17 @@ The hardware setup for the project requires the following main components:
 * USB Audio Device.
 ![USB Audio Device](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/20180806_004150.jpg)
 * Microphone with Automatic Gain Control.
-![Mic]()
+![Mic](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/adafruit_products_1713_LRG.jpg)
 * USB Breakout Board.
 ![Breakout](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/img_20180415_191031_yuZH16fK5x.jpg)
 
 ## Circuit Assembly
 
 The entire circuit is connected as shown in the assembly diagram:
-![Assembly]()
+![Assembly](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/idVYH8D_d.jpg)
 
 The actual circuit looks like this:
-![Practical]()
+![Practical](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/20180806_115257.jpg)
 
 ### Steps:
 
@@ -96,5 +96,5 @@ ctl.!default
 I will generally recommend everyone to try to solder male headers to the USB breakout board. I personally used female headers..and so had to use additional wires to connect to the PocketBeagle. 
 One thing that I learnt was that for the D+- pins we should try to use wires as short as possible.
 In my case I had an **error -71** in my dmesg logs everytime I connected the USB audio device using this configuration, signifying a power issue, the pocketbeagle was overwhelmed by it...as also signified by some babble errors.
-One way to tackle the problem is by using a USB powered hub to power the audio device...so that it does not draw power from the pocketbeagle, but this too...didn't work in my case. All my errors were removed using a rather simple hack, using male headers for the breakout board as well as shorting ID-GND and VB-VI pins on the pocketbeagle directly.
+One way to tackle the problem is by using a USB powered hub to power the audio device...so that it does not draw power from the pocketbeagle, but this too...didn't work in my case. All my errors were removed using a rather simple hack, using male headers for the breakout board as well as shorting ID-GND and VB-VI pins on the pocketbeagle directly, like ![this](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/blob/master/Images/DpvZxMX_d.jpg).
 
