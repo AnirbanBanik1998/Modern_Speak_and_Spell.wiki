@@ -2,8 +2,8 @@
 This is basically a project to rebrain the original Speak and Spell by Texas Instruments, first introduced in 1978. The main improvement over its predecessor is the addition of Speech to Text functionalities in addition to Text to Speech. Not only this but I have tried to increase the complexity of the games further, as well has worked on building game GUIs with pygame modules.
 
 ### Project structure description
-The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. Inputs like **START** and **GENERATE** (game-name) can launch any of the games...while inputs like **RESUME** resumes the previous game.
-The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves...subject to making an instance of the game class.
+The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. Inputs like **START** and **GENERATE** (game-name) can launch any of the games, while inputs like **RESUME** resumes the previous game.
+The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves, subject to making an instance of the game class.
 
 
 ### GSoC work done:
@@ -19,7 +19,7 @@ The hardware used for this project are:
 
 #### Aim 
 The final aim of this project to be fulfilled during GSOC are:
-1. Create a **Voice User-Interface** for the project, and an API to simplify the application of Voice Input in the games, giving various options to the future developers to create games efficiently...and update the API without making any changes to the game code.
+1. Create a **Voice User-Interface** for the project, and an API to simplify the application of Voice Input in the games, giving various options to the future developers to create games efficiently, and update the API without making any changes to the game code.
 2. Make all the games as present in the original Speak and Spell device with appropriate GUIs.
 3. Develop game-launching functionality to launch the games using voice input.
 4. Deploy the entire project on the PocketBeagle.
@@ -27,8 +27,8 @@ The final aim of this project to be fulfilled during GSOC are:
 #### Progress
 The progress during the ongoing GSOC period is summarised below:
 1. Succeeded in making the VUI and interacting with the games efficiently. I initially thought of using live speech decoding interface for this purpose, but felt that to efficiently record it continuously and operating on the recorded files would be quite productive.
-2. Almost finished working on the games...some UI refinements are still needed, and worked on voice-launching the games.
-3. There were some issues with the hardware...it couldn't be fixed earlier...solved it after some soldering. The entire project is yet to be checked on the hardware, but hopefully it will work fine.
+2. Almost finished working on the games, some UI refinements are still needed, and worked on voice-launching the games.
+3. There were some issues with the hardware, it couldn't be fixed earlier, solved it after some soldering. The entire project is yet to be checked on the hardware, but hopefully it will work fine.
 
 #### Future goals
 1. The main aim of this project is to provide a base for future work on building smart speakers/assistants with pocketbeagle.
