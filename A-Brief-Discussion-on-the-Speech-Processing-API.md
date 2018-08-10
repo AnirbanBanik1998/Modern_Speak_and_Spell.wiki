@@ -13,12 +13,13 @@ The solution was a script to wait until the first word is spoken, and neglect in
 The Speech Processing API mainly consists of the recorder and edit modules. 
 
 ```
-Class API.recorder.Recorder(DEFAULT_LIB_PATH, CHANNELS=1, RATE=16000, CHUNK_SIZE=1024, MIN_VOLUME=1600, OUTPUT_DIR='wav', SILENCE=3, TRIALS=None, MULTI=False, DECODE=False, LIB_FILE=None, TRANSCRIBE=False, OUTPUT_SHELL=None)
+class API.recorder.Recorder(DEFAULT_LM_PATH, DEFAULT_AM_PATH, CHANNELS=1, RATE=16000, CHUNK_SIZE=1024, MIN_VOLUME=1600, OUTPUT_DIR='wav', SILENCE=3, TRIALS=None, MULTI=False, DECODE=False, L_LIB=None, A_LIB=None, TRANSCRIBE=False, OUTPUT_SHELL=None)
 ```
 Here we discuss about their definitions and basic usage. 
 This basically allows for having a recording interface with multiple implementations.
 
-* DEFAULT_LIB_PATH -> This gives the relative path to the directory where the language models for speech decoding are kept.
+* DEFAULT_LM_PATH -> This gives the relative path to the directory where the language models for speech decoding are kept.
+* DEFAULT_AM_PATH -> This gives the relative path to the directory where the acoustic models for speech decoding are kept.
 * CHANNELS -> Generally should be kept mono, in order to effectively decode.
 * RATE -> The sampling rate specified for audio recording and decoding. 16kHz is preferred because CMUSphinx uses it.
 * CHUNK_SIZE -> The number of frames, the signals are split into. It is like a buffer which can be kept or thrown away.
@@ -35,7 +36,8 @@ We can also perform analysis of the individual chunks to determine what to do wi
 until Keyboard Interrupt is pressed. 
 * MULTI -> This option is used to determine if the user wants to save the audio in multiple files or not. If set to None, it overrides the previous audio file with a new one.
 * DECODE -> Checks whether the user wants to decode the audio file into text or just record it.
-* LIB_FILE -> Links to the reference language model, between the options 'commands', 'characters', and 'num' for this project.
+* L_LIB -> Links to the reference language model, between the options 'commands', 'characters', and 'num' for this project.
+* A_LIB -> Links to the reference acoustic model to be used for decoding. 
 * TRANSCRIBE -> Used to specify whether the user will enter the actual transcription of the audio too, for analysis.
 Mainly required in the accuracy_checker scripts which in turn help in improving the phonetic dictionary.
 * OUTPUT_SHELL -> Specifies the output shell script to be run after decoding the text from the audio. Though an optional parameter, it is mainly used to apply the the decoded text in some other process. For information on usage in the project check out the game_launcher scripts and the game codes.
