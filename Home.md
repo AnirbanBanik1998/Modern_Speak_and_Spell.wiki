@@ -13,7 +13,7 @@ It also consists of a main Game launcher script which voice-launches all the gam
 
 ### Quick-Start Guide:
 * Setup the hardware as described in the HW wiki page. Deploying the project on your PC will be easier, but to do so on the board follow the intricate details of the setup description carefully.
-* To voice-launch the games, go to ./Game/Game_launcher, start run_launcher.py and enter **voice** commands **START** or **GENERATE** (Game-Name) to launch the game-GUIs. For example to launch Hangman GUI, enter command START HANGMAN. For more information regarding this go to the description of the Game-launcher.
+* To voice-launch the games, go to ./Game/Game_launcher, start run_launcher.py and enter **voice** commands **START** or **GENERATE** (Game-Name) to launch the game-GUIs. For example to launch Hangman GUI, enter command **START HANGMAN**. For more information regarding this go to the description of the Game-launcher.
 * You can also manually launch the games, just go to the specific directories of the games, and follow the description given for further details.
 One example given:
 For manually launching Encrypter, migrate to ./Game/Games/Encrypter and run:
