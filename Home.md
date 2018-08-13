@@ -6,7 +6,7 @@ The project mainly consists of four Games:
 * Spell It! -> It asks the user to spell out a word correctly within a limited number of trials, and accordingly generates his score out of 10.
 * Hangman -> This asks the user to guess a word correctly when it is given in the form of dashes, like **beagle** is given as **----**. The scores are generated accordingly.
 * Encrypter -> This game consists of three parts, Encode, Decode, Guess. By selecting options between 1, 2, and 3 the user selects to play any one of the games. In Encode and Decode, an example is given how the encoding or decoding is carried out. The user guesses the shifting key and then accordingly encodes or decodes a word given. In the Guess game, the user has only to enter the correct shifting key as the answer.
-* Crossoword -> This is basically an extension of Hangman, where the user has to guess four words, given in rows and columns of a 4x4 matrix. The meanings are accordingly given for all of them so the user finds it easier to get to the result.
+* Crossword -> This is basically an extension of Hangman, where the user has to guess four words, given in rows and columns of a 4x4 matrix. The meanings are accordingly given for all of them so the user finds it easier to get to the result.
 **The games are both in terminal and GUI modes as of now.**
 
 It also consists of a main Game launcher script which voice-launches all the game GUIs.
@@ -17,11 +17,11 @@ It also consists of a main Game launcher script which voice-launches all the gam
 * You can also manually launch the games, just go to the specific directories of the games, and follow the description given for further details.
 One example given:
 For manually launching Encrypter, migrate to ./Game/Games/Encrypter and run:
-* For the terminal mode:
+1. For the terminal mode:
 ```
 python3 Encrypter.py
 ```
-* For the GUI mode:
+2. For the GUI mode:
 ```
 python3 Encrypter_gui.py
 ```
@@ -69,7 +69,6 @@ The progress during the ongoing GSOC period is summarised below:
 1. [Project Proposal Draft](http://elinux.org/BeagleBoard/GSoC/Modern_Speak_and_Spell)
 2. [Code](https://github.com/AnirbanBanik1998/Modern_Speak_and_Spell/)
 3. [Documentation](https://anirbanbanik1998.github.io/Modern_Speak_and_Spell/)
-4. [Dashboard](https://summerofcode.withgoogle.com/dashboard/project/5684045455818752/details/)
 
 
 
