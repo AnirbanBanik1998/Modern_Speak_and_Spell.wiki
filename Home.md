@@ -1,6 +1,30 @@
 ## Introduction to the project
 This is basically a project to rebrain the original Speak and Spell by Texas Instruments, first introduced in 1978. The main improvement over its predecessor is the addition of Speech to Text functionalities in addition to Text to Speech. Not only this but I have tried to increase the complexity of the games further, as well has worked on building game GUIs with pygame modules.
 
+### In the Project
+The project mainly consists of four Games:
+* Spell It! -> It asks the user to spell out a word correctly within a limited number of trials, and accordingly generates his score out of 10.
+* Hangman -> This asks the user to guess a word correctly when it is given in the form of dashes, like **beagle** is given as **----**. The scores are generated accordingly.
+* Encrypter -> This game consists of three parts, Encode, Decode, Guess. By selecting options between 1, 2, and 3 the user selects to play any one of the games. In Encode and Decode, an example is given how the encoding or decoding is carried out. The user guesses the shifting key and then accordingly encodes or decodes a word given. In the Guess game, the user has only to enter the correct shifting key as the answer.
+* Crossoword -> This is basically an extension of Hangman, where the user has to guess four words, given in rows and columns of a 4x4 matrix. The meanings are accordingly given for all of them so the user finds it easier to get to the result.
+**The games are both in terminal and GUI modes as of now.**
+
+It also consists of a main Game launcher script which voice-launches all the game GUIs.
+
+### Quick-Start Guide:
+* To voice-launch the games, go to ./Game/Game_launcher, start run_launcher.py and enter **voice** commands **START** or **GENERATE** (Game-Name) to launch the game-GUIs. For example to launch Hangman GUI, enter command START HANGMAN. For more information regarding this go to the description of the Game-launcher.
+* You can also manually launch the games, just go to the specific directories of the games, and follow the description given for further details.
+One example given:
+For manually launching Encrypter, migrate to ./Game/Games/Encrypter and run:
+* For the terminal mode:
+```
+python3 Encrypter.py
+```
+* For the GUI mode:
+```
+python3 Encrypter_gui.py
+```
+
 ### Project structure description
 The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. Inputs like **START** and **GENERATE** (game-name) can launch any of the games, while inputs like **RESUME** resumes the previous game.
 The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves, subject to making an instance of the game class.
