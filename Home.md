@@ -12,6 +12,7 @@ The project mainly consists of four Games:
 It also consists of a main Game launcher script which voice-launches all the game GUIs.
 
 ### Quick-Start Guide:
+* Setup the hardware as described in the HW wiki page. Deploying the project on your PC will be easier, but to do so on the board follow the intricate details of the setup description carefully.
 * To voice-launch the games, go to ./Game/Game_launcher, start run_launcher.py and enter **voice** commands **START** or **GENERATE** (Game-Name) to launch the game-GUIs. For example to launch Hangman GUI, enter command START HANGMAN. For more information regarding this go to the description of the Game-launcher.
 * You can also manually launch the games, just go to the specific directories of the games, and follow the description given for further details.
 One example given:
@@ -26,7 +27,7 @@ python3 Encrypter_gui.py
 ```
 
 ### Project structure description
-The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script.
+The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. **All the games are Voice-I/O based games, and require no input from the keyboard**.
 The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves, subject to making an instance of the game class.
 
 
@@ -52,7 +53,13 @@ The final aim of this project to be fulfilled during GSOC are:
 The progress during the ongoing GSOC period is summarised below:
 1. Succeeded in making the VUI and interacting with the games efficiently. I initially thought of using live speech decoding interface for this purpose, but felt that to efficiently record it continuously and operating on the recorded files would be quite productive.
 2. Almost finished working on the games, some UI refinements are still needed, and worked on voice-launching the games.
-3. There were some issues with the hardware, it couldn't be fixed earlier, solved it after some soldering. As far as of now the audio works on the pocketbeagle, See the 
+3. There were some issues with the hardware, it couldn't be fixed earlier, solved it after some soldering. As far as of now the audio works on the pocketbeagle, subject to some changes in the configuration files of ALSA, as described in the Hardware setup wiki page.
+
+#### To Do
+* Support the voice launching of the terminal modes of the games as well.
+* Test the working of the game GUI on the pocketbeagle.
+* Refine the terminal modes and suppress any unwanted logs.
+* Improve the API structure further to help in building better VUI architectures.
 
 #### Future goals
 1. The main aim of this project is to provide a base for future work on building smart speakers/assistants with pocketbeagle.
