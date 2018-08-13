@@ -26,7 +26,7 @@ python3 Encrypter_gui.py
 ```
 
 ### Project structure description
-The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script. Inputs like **START** and **GENERATE** (game-name) can launch any of the games, while inputs like **RESUME** resumes the previous game.
+The four games in the project can be run both manually or automatically run by calling them via the Game_launcher script.
 The game codes have been structured so that the game GUI scripts uses core functionalities from the main game script while the terminal version of the game can be run from the main scripts themselves, subject to making an instance of the game class.
 
 
@@ -52,7 +52,7 @@ The final aim of this project to be fulfilled during GSOC are:
 The progress during the ongoing GSOC period is summarised below:
 1. Succeeded in making the VUI and interacting with the games efficiently. I initially thought of using live speech decoding interface for this purpose, but felt that to efficiently record it continuously and operating on the recorded files would be quite productive.
 2. Almost finished working on the games, some UI refinements are still needed, and worked on voice-launching the games.
-3. There were some issues with the hardware, it couldn't be fixed earlier, solved it after some soldering. The entire project is yet to be checked on the hardware, but hopefully it will work fine.
+3. There were some issues with the hardware, it couldn't be fixed earlier, solved it after some soldering. As far as of now the audio works on the pocketbeagle, See the 
 
 #### Future goals
 1. The main aim of this project is to provide a base for future work on building smart speakers/assistants with pocketbeagle.
