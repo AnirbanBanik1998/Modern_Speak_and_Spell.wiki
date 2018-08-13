@@ -60,6 +60,7 @@ The progress during the ongoing GSOC period is summarised below:
 * Test the working of the game GUI on the pocketbeagle.
 * Refine the terminal modes and suppress any unwanted logs.
 * Improve the API structure further to help in building better VUI architectures.
+* Auto-starting the game-launcher script on boot-up.
 
 #### Future goals
 1. The main aim of this project is to provide a base for future work on building smart speakers/assistants with pocketbeagle.
